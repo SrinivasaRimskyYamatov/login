@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ユーザー登録</title>
+
+<style>
+
+body{
+    background:#008080;
+    font-family:MS Gothic;
+    margin:0;
+    padding-top:40px;
+}
+
+.window{
+    width:520px;
+    margin:auto;
+    border:2px solid black;
+    background:#c0c0c0;
+    box-shadow:6px 6px 0px #404040;
+}
+
+.titlebar{
+    background:navy;
+    color:white;
+    padding:8px;
+    font-weight:bold;
+}
+
+.content{
+    padding:20px;
+}
+
+.group{
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+}
+
+input{
+    width:100%;
+    padding:6px;
+    border:2px inset white;
+    background:white;
+    box-sizing:border-box;
+    font-family:MS Gothic;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border:2px outset white;
+    background:#dcdcdc;
+    cursor:pointer;
+    font-family:MS Gothic;
+    font-size:16px;
+}
+
+button:active{
+    border:2px inset white;
+}
+
+.section{
+    margin-top:25px;
+    margin-bottom:10px;
+    padding:5px;
+    background:#808080;
+    color:white;
+    font-weight:bold;
+}
+
+.footer{
+    margin-top:20px;
+    text-align:center;
+    font-size:12px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="window">
+
+    <div class="titlebar">
+        USER REGISTER SYSTEM
+    </div>
+
+    <div class="content">
+
+        <form action="/register" method="POST">
+
+            <div class="section">
+                基本情報
+            </div>
+
+            <div class="group">
+                <label>本名</label>
+                <input type="text" name="realName" required>
+            </div>
+
+            <div class="group">
+                <label>ユーザー名</label>
+                <input type="text" name="userName" required>
+            </div>
+
+            <div class="group">
+                <label>メールアドレス</label>
+                <input type="email" name="email" required>
+            </div>
+
+            <div class="section">
+                メールアドレスパスワード
+            </div>
+
+            <div class="group">
+                <label>パスワード</label>
+                <input type="password" name="password" required>
+            </div>
+
+            <div class="group">
+                <label>パスワード確認</label>
+                <input type="password" name="confirmPassword" required>
+            </div>
+
+            <div class="section">
+                使用パスワード
+            </div>
+
+            <div class="group">
+                <label>使うパスワード</label>
+                <input type="password" name="usePassword" required>
+            </div>
+
+            <div class="group">
+                <label>使うパスワード確認</label>
+                <input type="password" name="confirmUsePassword" required>
+            </div>
+
+            <button type="submit">
+                登録
+            </button>
+
+        </form>
+
+        <div class="footer">
+            Node.js Registration Server
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
